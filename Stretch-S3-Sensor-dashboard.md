@@ -9,9 +9,9 @@
 - Hovering a point or reading its label shows the time and the value.
 
 **Done means:**
-- The chart shows every temperature reading in the capture and every battery reading, and none from a damaged frame.
+- The chart shows every temperature reading in the capture and every battery reading.
 - The first temperature point is the one in the worked example in `docs/sensor-link-notes.md`.
-- The endpoint has tests.
+- The endpoint has tests, including one where a reading frame with a bad CRC is left out. The sample has no damaged reading frame, so this test is the only way to show it.
 - `python -m pytest` passes.
 
 **How to check:** restart the app, open the Office network sample and look at the overview panel. Ask Bob how many readings of each kind there are and compare with the chart.

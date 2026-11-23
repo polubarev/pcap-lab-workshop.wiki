@@ -56,7 +56,7 @@ Your browser opens PCAP Lab. Click **Office network**: you should see a network 
 2. When Bob asks whether you trust the folder, choose to **trust** it. In an untrusted folder Bob works in safe mode, and project rules and auto-approval are switched off.
 3. Open **Terminal → New Terminal** and activate the environment there too: `.venv\Scripts\Activate.ps1` on Windows, `source .venv/bin/activate` on macOS. Check that `python --version` works.
 4. Let Bob work without asking about every step. In Bob's **Auto-approval Settings**, turn on auto-approval for **Read**, **Edit** and **Execute**. Bob can then read and edit files inside this project folder without asking. With Execute on, Bob runs only commands on the allowed list without asking: read-only ones such as `git status` and `git diff` are on it by default. Any other command still asks first.
-5. Allow Bob's test command once. Start a new chat in **Agent** mode and send: `Run the tests with the project's virtual environment and tell me the result.` Bob runs `.venv\Scripts\python -m pytest` on Windows or `.venv/bin/python -m pytest` on macOS. When it asks, click **Allow command globally**. From now on Bob runs the tests without asking.
+5. Allow Bob's test command once. Start a new chat in **Agent** mode and send: `Run the tests with the project's virtual environment and tell me the result.` Bob runs `.venv\Scripts\python -m pytest` on Windows or `.venv/bin/python -m pytest` on macOS. When it asks, click **Allow command globally**. From now on Bob runs the tests without asking. On the day, do the same for other commands Bob keeps asking about: waiting for approvals costs more time than Bob's work.
 
 ## Troubleshooting
 

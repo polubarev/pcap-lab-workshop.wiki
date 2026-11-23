@@ -26,7 +26,7 @@ Not set up yet? Do [Setup and troubleshooting](Setup-and-troubleshooting) first.
 | [5 · Decoder race](Task-5-Decoder-race) | Decode an undocumented binary protocol | 30 + 20 for the first group | 45 min |
 | [Bonus · Code review](Bonus-Code-review) | Review a prepared branch | 5 per problem found | 20 min |
 
-**Done early? Stretch tasks.** Each one builds on a task above, except S4.
+**Done early? Stretch tasks** (the invitation email calls them "Backlog"). Each one builds on a task above, except S4.
 
 | Stretch | Theme | Needs | Points | Target time |
 |---|---|---|---|---|
@@ -45,8 +45,10 @@ Points and rules: [Scoring](Scoring).
 - **Terminal:** **Terminal → New Terminal** opens a terminal in the project folder (PowerShell on Windows, zsh on macOS). Activate the environment once per terminal: `.venv\Scripts\Activate.ps1` on Windows, `source .venv/bin/activate` on macOS. After that, every command on these pages is the same on both systems.
 - **New chat:** the **New chat** button at the top of the Bob chat panel starts a fresh task. Start a new chat for every task.
 - **Modes:** the mode selector is left of the chat input. *Ask* explains without changing files or running commands, *Plan* designs before coding, *Agent* changes files and runs commands. Each task page says which mode to use.
-- **Approvals:** when Bob wants to run a command it has not been allowed to run, it asks and waits. Watch the chat: Bob does nothing until you answer. Read the command, then approve it.
+- **Approvals:** when Bob wants to run a command it has not been allowed to run, it asks and waits. Watch the chat: Bob does nothing until you answer. Read the command, then approve it. Approvals were most of the waiting in our rehearsal: for a command Bob will run again and again, such as the project's Python (`.venv\Scripts\python …` on Windows, `.venv/bin/python …` on macOS), click **Allow command globally**.
 - **Write your own prompts.** Describe the problem, the conditions and what "done" means. The goal is that Bob does the work and you steer it.
+- **Ask for tests first.** Bob writes the failing test before the code only when your prompt asks for it. Say so whenever a task page asks for a test that fails before the fix.
+- **Stuck?** Tasks 1–4 and the bonus have a hidden **starter prompt** at the bottom of the page. Try your own prompt first and open it only if you are stuck. Task 5 and the stretch tasks have none.
 
 ## How every task works
 
@@ -57,6 +59,8 @@ Points and rules: [Scoring](Scoring).
    python run.py
    ```
    Run the tests, then start the app and do the check on the task page. Stop the app with `Ctrl+C`; after code changes, start it again.
+
+   **Always check in the browser.** Bob cannot see the browser. In our rehearsal, features passed every test and still did not work on screen. Your facilitator scores what the app shows.
 3. **Save it with a commit** when the task works:
    ```
    git add -A

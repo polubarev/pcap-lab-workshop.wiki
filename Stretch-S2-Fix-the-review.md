@@ -15,8 +15,10 @@ When you are done, commit, and go back with `git switch main`.
 
 **Careful with the file-name problem.** If you try it by hand or in a test before it is fixed, use a harmless name such as `../evil.csv`. A name such as `../run.py` really overwrites the app's own file.
 
+**Before you commit,** run `git status` and delete anything your tries or tests left behind, such as `evil.csv` in the project folder.
+
 **Done means:**
-- For each problem you fix: a test that fails before the fix (show it in the Bob chat) and passes after.
+- For each problem you fix: a test that fails before the fix (show it in the Bob chat) and passes after. Ask Bob for this order in your prompt: it does not always do it by itself.
 - The feature still works: host names still appear in the inspector, and **Export conversations (CSV)** still downloads a CSV.
 - `python -m pytest` passes on `review-fixes`.
 

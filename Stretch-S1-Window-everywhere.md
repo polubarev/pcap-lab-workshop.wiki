@@ -12,8 +12,8 @@
 **Done means:**
 - With a window selected, the Packets number in the summary row matches the packet count in the Packets view.
 - In the Packets view, filtering to one host and TCP inside the window gives fewer packets than the window alone. Clearing the window keeps the host and TCP filters.
-- Clear: 5,629 packets again, everywhere.
+- Clear: every number is back to the whole capture, for example **5,629 packets, 24 hosts and 107 conversations** in the summary row.
 - The windowed summary is computed by the backend, and it has tests, including a combined window + filter test.
 - `python -m pytest` passes.
 
-**How to check:** restart the app, drag over the spike around 3:20, compare the summary row with the Packets view, add a host filter, then clear the window.
+**How to check:** restart the app, drag over the spike around 3:20, compare the summary row with the Packets view, add a host filter, then clear the window and check every number in the summary row again. Passing tests are not enough: check it in the browser.
