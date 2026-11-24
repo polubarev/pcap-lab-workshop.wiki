@@ -4,17 +4,6 @@ Instructions for Tuesday 24 November 2026. Your group works with **IBM Bob** on 
 
 Not set up yet? Do [Setup and troubleshooting](Setup-and-troubleshooting) first.
 
-## The day
-
-| Time | Block |
-|---|---|
-| 11:00 | Kick-off: groups, rules and a tour of the app |
-| 11:10 | Tasks 1–4, in any order |
-| 12:00 | Lunch |
-| 12:45 | **Decoder race (task 5) starts for everyone.** Continue tasks 1–4 and the bonus as you like |
-| 14:15 | Final scoring |
-| 14:30 | Each group presents, winner announced |
-
 ## Tasks
 
 | Task | Theme | Points | Target time |
