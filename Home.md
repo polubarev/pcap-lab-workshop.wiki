@@ -75,4 +75,4 @@ Work in your own copy on `main`. Do not push.
 
 - The app runs at <http://127.0.0.1:8050>. The **Office network** sample is what every task uses.
 - `docs/architecture.md` in the repository explains how the code fits together.
-- Stuck for more than 10 minutes? Call your facilitator.
+- Stuck for more than 10 minutes? Ask your facilitator.
