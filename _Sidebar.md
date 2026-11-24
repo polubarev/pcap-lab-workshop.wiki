@@ -7,7 +7,7 @@
 - [2 · Wrong ports](Task-2-Wrong-ports)
 - [3 · Time window](Task-3-Time-window)
 - [4 · Suspicious activity](Task-4-Suspicious-activity)
-- [5 · Decoder challenge](Task-5-Decoder-race)
+- [5 · Decoder challenge](Task-5-Decoder-challenge)
 - [Bonus · Code review](Bonus-Code-review)
 
 **Stretch tasks**

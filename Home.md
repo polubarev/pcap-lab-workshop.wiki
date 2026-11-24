@@ -12,7 +12,7 @@ Not set up yet? Do [Setup and troubleshooting](Setup-and-troubleshooting) first.
 | [2 · Wrong ports](Task-2-Wrong-ports) | Fix a bug, test first | 20 min |
 | [3 · Time window](Task-3-Time-window) | Feature across backend and UI | 30 min |
 | [4 · Suspicious activity](Task-4-Suspicious-activity) | Detection logic | 30 min |
-| [5 · Decoder challenge](Task-5-Decoder-race) | Decode an undocumented binary protocol | 45 min |
+| [5 · Decoder challenge](Task-5-Decoder-challenge) | Decode an undocumented binary protocol | 45 min |
 | [Bonus · Code review](Bonus-Code-review) | Review a prepared branch | 20 min |
 
 **Done early? Stretch tasks** (the invitation email calls them "Backlog"). Each one builds on a task above, except S4.
