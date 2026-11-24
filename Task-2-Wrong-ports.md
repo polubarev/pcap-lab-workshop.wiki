@@ -1,6 +1,6 @@
 # Task 2 · Wrong ports
 
-**Points:** 15. **Target time:** about 20 minutes. **Bob mode:** Agent.
+**Target time:** about 20 minutes. **Bob mode:** Agent.
 
 **The problem.** We planted a bug on purpose. Open the **Office network** sample and look at **Top ports** in the right-hand panel: most of the traffic is web browsing and file sharing, so we expect **TCP 443 (HTTPS)** and **TCP 445 (SMB)** near the top. Instead the top of the list is **TCP 3018**, **TCP 47873** and **TCP 48385**, with no service names. Hosts in the inspector are missing their service names too. DNS and NTP look correct.
 
@@ -15,7 +15,7 @@ Bob does not always work test-first by itself: **say it in your prompt** ("first
 - Your new test fails without the fix and passes with it.
 - `python -m pytest` passes.
 
-**How to check:** restart the app (`python run.py`), open the Office network sample and look at Top ports. Show your facilitator the point in the Bob chat where the new test failed before the fix.
+**How to check:** restart the app (`python run.py`), open the Office network sample and look at Top ports.
 
 <details>
 <summary><strong>Stuck? Starter prompt</strong> (try your own first)</summary>

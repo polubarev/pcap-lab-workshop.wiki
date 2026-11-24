@@ -1,30 +1,30 @@
 # PCAP Lab hackathon: IBM Bob developer day
 
-Instructions for Tuesday 24 November 2026. Your group works with **IBM Bob** on PCAP Lab, a small network-capture explorer: open a `.pcap` file and see who talks to whom, down to the last byte. Groups compete for points.
+Instructions for Tuesday 24 November 2026. Your group works with **IBM Bob** on PCAP Lab, a small network-capture explorer: open a `.pcap` file and see who talks to whom, down to the last byte.
 
 Not set up yet? Do [Setup and troubleshooting](Setup-and-troubleshooting) first.
 
 ## Tasks
 
-| Task | Theme | Points | Target time |
-|---|---|---|---|
-| [1 · Explain the app](Task-1-Explain-the-app) | Understand existing code | 10 | 15 min |
-| [2 · Wrong ports](Task-2-Wrong-ports) | Fix a bug, test first | 15 | 20 min |
-| [3 · Time window](Task-3-Time-window) | Feature across backend and UI | 20 | 30 min |
-| [4 · Suspicious activity](Task-4-Suspicious-activity) | Detection logic | 25 | 30 min |
-| [5 · Decoder race](Task-5-Decoder-race) | Decode an undocumented binary protocol | 30 + 20 for the first group | 45 min |
-| [Bonus · Code review](Bonus-Code-review) | Review a prepared branch | 5 per problem found | 20 min |
+| Task | Theme | Target time |
+|---|---|---|
+| [1 · Explain the app](Task-1-Explain-the-app) | Understand existing code | 15 min |
+| [2 · Wrong ports](Task-2-Wrong-ports) | Fix a bug, test first | 20 min |
+| [3 · Time window](Task-3-Time-window) | Feature across backend and UI | 30 min |
+| [4 · Suspicious activity](Task-4-Suspicious-activity) | Detection logic | 30 min |
+| [5 · Decoder challenge](Task-5-Decoder-race) | Decode an undocumented binary protocol | 45 min |
+| [Bonus · Code review](Bonus-Code-review) | Review a prepared branch | 20 min |
 
 **Done early? Stretch tasks** (the invitation email calls them "Backlog"). Each one builds on a task above, except S4.
 
-| Stretch | Theme | Needs | Points | Target time |
-|---|---|---|---|---|
-| [S1 · Window everywhere](Stretch-S1-Window-everywhere) | Every number follows the time window | Task 3 | 15 | 25 min |
-| [S2 · Fix what you found](Stretch-S2-Fix-the-review) | Fix the review's problems, test first | Bonus | 5 per fix | 25 min |
-| [S3 · Sensor dashboard](Stretch-S3-Sensor-dashboard) | Chart the sensor's readings | Task 5 | 15 | 25 min |
-| [S4 · pcapng support](Stretch-S4-pcapng) | Read Wireshark's newer file format | — | 20 | 30 min |
+| Stretch | Theme | Needs | Target time |
+|---|---|---|---|
+| [S1 · Window everywhere](Stretch-S1-Window-everywhere) | Every number follows the time window | Task 3 | 25 min |
+| [S2 · Fix what you found](Stretch-S2-Fix-the-review) | Fix the review's problems, test first | Bonus | 25 min |
+| [S3 · Sensor dashboard](Stretch-S3-Sensor-dashboard) | Chart the sensor's readings | Task 5 | 25 min |
+| [S4 · pcapng support](Stretch-S4-pcapng) | Read Wireshark's newer file format | — | 30 min |
 
-Points and rules: [Scoring](Scoring).
+Do as much as you can during the workshop.
 
 **Tasks are independent.** Do them in any order, and on any laptop in your group: split up, pair up or all work on one task together. Your call.
 
@@ -49,14 +49,13 @@ Points and rules: [Scoring](Scoring).
    ```
    Run the tests, then start the app and do the check on the task page. Stop the app with `Ctrl+C`; after code changes, start it again.
 
-   **Always check in the browser.** Bob cannot see the browser. In our rehearsal, features passed every test and still did not work on screen. Your facilitator scores what the app shows.
+   **Always check in the browser.** Bob cannot see the browser. In our rehearsal, features passed every test and still did not work on screen.
 3. **Save it with a commit** when the task works:
    ```
    git add -A
    git commit -m "Task <#>: <short summary>"
    ```
    This gives you a safe point: if the next task goes wrong, `git restore .` and `git clean -fd` take you back to it. Tasks 1 and the bonus change no files; "nothing to commit" is fine there.
-4. **Call your facilitator** to score the task. They check the result on your laptop.
 
 Work in your own copy on `main`. Do not push.
 

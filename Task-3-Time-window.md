@@ -1,6 +1,6 @@
 # Task 3 · Time window
 
-**Points:** 20. **Target time:** about 30 minutes. **Bob mode:** start in Plan, then Agent.
+**Target time:** about 30 minutes. **Bob mode:** start in Plan, then Agent.
 
 **The feature.** The **Traffic over time** chart shows when things happen, but you cannot zoom in on a moment. Add a time window:
 

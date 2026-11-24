@@ -1,6 +1,6 @@
 # Stretch S4 · pcapng support
 
-**Points:** 20. **Target time:** about 30 minutes. **Bob mode:** Agent.
+**Target time:** about 30 minutes. **Bob mode:** Agent.
 
 **The problem.** Wireshark saves captures as **pcapng** by default, and PCAP Lab only reads the older pcap format. Opening a pcapng file today shows "This is a pcapng file. Save it as…". The repository has the same office traffic in both formats: `samples/office-network.pcap` and `samples/office-network.pcapng`.
 

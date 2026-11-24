@@ -1,6 +1,6 @@
-# Task 5 · Decoder race
+# Task 5 · Decoder challenge
 
-**Points:** 30, plus **20 for the first group** that shows the correct message. **Starts at 12:45 for everyone.** **Bob mode:** Agent.
+**Bob mode:** Agent.
 
 **The incident.** A field sensor gateway (`10.20.0.77`) reports to a ground station (`10.20.0.10`) over UDP port 5555, using a protocol nobody documented properly. Somewhere in this traffic the sensor sends a **text message**. Find it.
 
@@ -15,7 +15,3 @@ In PCAP Lab these packets show only as **Data**: raw bytes. All we have are inco
 - The decoded fields appear for every port-5555 packet.
 - Your code reveals the message, and it reads as a sentence.
 - The parser has tests. `python -m pytest` passes.
-
-**Stuck?** Your facilitator has three **clue cards**. Each costs 5 points.
-
-**How it is scored:** show your facilitator the decoded packet and the message. The first group with the correct message gets the bonus.

@@ -1,6 +1,6 @@
 # Task 4 · Suspicious activity
 
-**Points:** 25. **Target time:** about 30 minutes. **Bob mode:** Agent.
+**Target time:** about 30 minutes. **Bob mode:** Agent.
 
 **The feature.** PCAP Lab only draws traffic. Make it point out suspicious behaviour by itself. Detect two patterns in a capture:
 
@@ -16,8 +16,6 @@ Show the results in the app:
 - The Office network sample shows exactly the suspicious activity it contains, and nothing from normal traffic.
 - Both detectors have tests, including one that shows normal traffic is not flagged.
 - `python -m pytest` passes.
-
-**How it is scored:** your facilitator checks your findings against the answer key. A finding that is missing or a false alarm costs 5 points.
 
 <details>
 <summary><strong>Stuck? Starter prompt</strong> (try your own first)</summary>

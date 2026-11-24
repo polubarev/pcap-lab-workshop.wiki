@@ -1,6 +1,6 @@
 # Task 1 · Explain the app
 
-**Points:** 10. **Target time:** about 15 minutes. **Bob mode:** Ask.
+**Target time:** about 15 minutes. **Bob mode:** Ask.
 
 **The task.** Without changing any code, use Bob to understand PCAP Lab and explain the whole path from the moment a user clicks the **Office network** sample until the network graph appears on screen: which files and functions run, what data structures are built in between, and which API calls the browser makes.
 
@@ -14,8 +14,6 @@ Then answer these three questions with Bob's help:
 - A written explanation and a diagram of the flow (Bob can draw it as a Mermaid diagram).
 - Correct answers to the three questions, with file names.
 - `git status` shows no changed files.
-
-**How it is scored:** your facilitator reads your diagram and asks one follow-up question.
 
 <details>
 <summary><strong>Stuck? Starter prompt</strong> (try your own first)</summary>

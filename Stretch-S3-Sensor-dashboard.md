@@ -1,6 +1,6 @@
 # Stretch S3 · Sensor dashboard
 
-**Points:** 15. **Target time:** about 25 minutes. **Bob mode:** Agent. **Needs:** task 5 working on this laptop.
+**Target time:** about 25 minutes. **Bob mode:** Agent. **Needs:** task 5 working on this laptop.
 
 **The feature.** The sensor gateway does not only send a message: it reports temperature and battery voltage all through the capture. Show them.
 

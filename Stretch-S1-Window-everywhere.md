@@ -1,6 +1,6 @@
 # Stretch S1 · Window everywhere
 
-**Points:** 15. **Target time:** about 25 minutes. **Bob mode:** Agent. **Needs:** task 3 working on this laptop.
+**Target time:** about 25 minutes. **Bob mode:** Agent. **Needs:** task 3 working on this laptop.
 
 **The problem.** After task 3, the graph and the packet list follow the selected time window, but the rest of the screen still describes the whole capture. A user who selects ten seconds still reads "5,629 packets" in the summary row.
 
